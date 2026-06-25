@@ -1,0 +1,12 @@
+{
+  "name": "resumegenius",
+  "version": "1.0.0",
+  "description": "ATS-Optimized Resume Builder — Free & Instant",
+  "scripts": {
+    "dev": "serve . -p 3000",
+    "start": "serve . -p 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
